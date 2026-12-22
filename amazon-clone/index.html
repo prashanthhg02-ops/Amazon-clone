@@ -2,8 +2,8 @@
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
-    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Amazon Clone | Storefront</title>
     <link
       rel="stylesheet"
       href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
@@ -12,210 +12,127 @@
       referrerpolicy="no-referrer"
     />
     <link rel="stylesheet" href="style.css" />
-    <title>Document</title>
+    <script src="storefront.js" defer></script>
   </head>
-  <body>
+  <body id="top">
     <header>
-      <nav>
+      <nav aria-label="Storefront navigation">
         <div class="navbar">
-          <div class="logo border"></div>
+          <a class="logo border" href="#top" aria-label="Amazon Clone home"></a>
           <div class="nav-add border">
             <p class="add-first">Deliver to</p>
             <div class="add-icon">
-              <i class="fa-solid fa-location-dot"></i>
+              <i class="fa-solid fa-location-dot" aria-hidden="true"></i>
               <p class="add-second">India</p>
             </div>
           </div>
-
-          <div class="nav-search">
-            <select class="search-select">
-              <option>All</option>
-              <option>Electronics</option>
-              <option>Beauty Picks</option>
-              <option>Clothes</option>
+          <form class="nav-search" id="category-search" role="search">
+            <label class="visually-hidden" for="search-category">Category</label>
+            <select id="search-category" class="search-select">
+              <option value="all">All</option>
+              <option value="Health & Personal Care">Health</option>
+              <option value="Clothes">Clothes</option>
+              <option value="Furniture">Furniture</option>
+              <option value="Electronics">Electronics</option>
+              <option value="Beauty Picks">Beauty</option>
+              <option value="Pet Care">Pets</option>
+              <option value="New Arrivals in Toys">Toys</option>
+              <option value="Discover Fashion Trends">Fashion</option>
             </select>
-            <input placeholder="Search Amazon" class="search-input" />
-            <div class="search-icon">
-              <i class="fa-solid fa-magnifying-glass"></i>
-            </div>
-          </div>
-
+            <label class="visually-hidden" for="search-input">Search categories</label>
+            <input id="search-input" type="search" placeholder="Search categories" class="search-input" />
+            <button class="search-icon" type="submit" aria-label="Search">
+              <i class="fa-solid fa-magnifying-glass" aria-hidden="true"></i>
+            </button>
+          </form>
           <div class="nav-signin border">
-            <p><span> Hello, Sign in</span></p>
-            <p class="nav-second">Account & Lists</p>
+            <p class="nav-small">Hello, Sign in</p>
+            <p class="nav-second">Account &amp; Lists</p>
           </div>
-
           <div class="nav-returnn border">
-            <p><span>Returns</span></p>
-            <p class="nav-second">& Orders </p>
+            <p class="nav-small">Returns</p>
+            <p class="nav-second">&amp; Orders</p>
           </div>
-
-
-          <div class="nav-cart">
-
-            <i class="fa-solid fa-cart-shopping"></i>    
-            Cart
+          <div class="nav-cart border">
+            <i class="fa-solid fa-cart-shopping" aria-hidden="true"></i> Cart
           </div>
         </div>
       </nav>
-
-      <div class="pannel">
-        <div class="pannel-all">
-          <i class="fa-solid fa-bars"></i>
-          All
-        </div>
+      <div class="pannel" aria-label="Storefront highlights">
+        <div class="pannel-all"><i class="fa-solid fa-bars" aria-hidden="true"></i> Storefront</div>
         <div class="pannel-ops">
-          <p>Today's Deals</p>
-          <p>Customer Service</p>
-          <p>Registry</p>
-          <p> gift card</p>
-          <p>Sell</p>
+          <span>Today's Deals</span>
+          <span>Customer Service</span>
+          <span>Registry</span>
+          <span>Gift Card</span>
+          <span>Sell</span>
         </div>
-        <div class="pannel-deals">
-          Shop deals in Electronics
-        </div>
+        <div class="pannel-deals">Shop deals in Electronics</div>
       </div>
     </header>
 
-    <div class="hero-section">
-      <div class="hero-msg">
-        <p>You are on amazon.com. You can also shop on Amazon India for millions of products with fast local delivery. <a href="https://www.amazon.in"> Click here to go to amazon.in</a></p>
-      </div>
-    </div>
+    <main>
+      <section class="hero-section" aria-label="Storefront announcement">
+        <div class="hero-msg">
+          <p>This is an academic storefront. You can also shop on Amazon India.
+            <a href="https://www.amazon.in">Visit Amazon India</a>
+          </p>
+        </div>
+      </section>
 
-
-    <div class="shop-section">
-      <div class="box">
-       <div class="box-content">
-        <h2>Health & Personal Care</h2>
-        <div class="box-img" style="background-image: url(images/box2_image.jpg);"></div>
-        <p>See More</p>
-       </div>
-      </div>
-
-
-      <div class="box"> <div class="box-content">
-        <h2>Clothes</h2>
-        <div class="box-img" style="background-image: url(images/box1_image.jpg);"></div>
-        <p>See More</p>
-       </div></div>
-
-
-      <div class="box"> <div class="box-content">
-        <h2>Furniture</h2>
-        <div class="box-img" style="background-image: url(images/box3_image.jpg);"></div>
-        <p>See More</p>
-       </div></div>
-
-
-      <div class="box"> <div class="box-content">
-        <h2>Electronics</h2>
-        <div class="box-img" style="background-image: url(images/box4_image.jpg);"></div>
-        <p>See More</p>
-       </div></div>
-
-
-
-      <div class="box">
-       <div class="box-content">
-        <h2>Beauty Picks</h2>
-        <div class="box-img" style="background-image: url(images/box5_image.jpg);"></div>
-        <p>See More</p>
-       </div>
-      </div>
-
-
-      <div class="box"> <div class="box-content">
-        <h2>Pet Care</h2>
-        <div class="box-img" style="background-image: url(images/box6_image.jpg);"></div>
-        <p>See More</p>
-       </div></div>
-
-
-      <div class="box"> <div class="box-content">
-        <h2>New Arrival in Toys</h2>
-        <div class="box-img" style="background-image: url(images/box7_image.jpg);"></div>
-        <p>See More</p>
-       </div></div>
-
-
-      <div class="box"> <div class="box-content">
-        <h2>Discover Fasion Trends</h2>
-        <div class="box-img" style="background-image: url(images/box8_image.jpg);"></div>
-        <p>See More</p>
-       </div></div>
-    </div>
-
-
+      <section class="catalogue" aria-labelledby="catalogue-title">
+        <div class="catalogue-heading">
+          <h1 id="catalogue-title">Shop by category</h1>
+          <p id="result-count" role="status" aria-live="polite">8 categories</p>
+        </div>
+        <div class="shop-section">
+          <article class="box" data-category="Health & Personal Care">
+            <h2>Health &amp; Personal Care</h2>
+            <img class="box-img" src="images/box2_image.jpg" alt="" />
+          </article>
+          <article class="box" data-category="Clothes">
+            <h2>Clothes</h2>
+            <img class="box-img" src="images/box1_image.jpg" alt="" />
+          </article>
+          <article class="box" data-category="Furniture">
+            <h2>Furniture</h2>
+            <img class="box-img" src="images/box3_image.jpg" alt="" />
+          </article>
+          <article class="box" data-category="Electronics">
+            <h2>Electronics</h2>
+            <img class="box-img" src="images/box4_image.jpg" alt="" />
+          </article>
+          <article class="box" data-category="Beauty Picks">
+            <h2>Beauty Picks</h2>
+            <img class="box-img" src="images/box5_image.jpg" alt="" />
+          </article>
+          <article class="box" data-category="Pet Care">
+            <h2>Pet Care</h2>
+            <img class="box-img" src="images/box6_image.jpg" alt="" />
+          </article>
+          <article class="box" data-category="New Arrivals in Toys">
+            <h2>New Arrivals in Toys</h2>
+            <img class="box-img" src="images/box7_image.jpg" alt="" />
+          </article>
+          <article class="box" data-category="Discover Fashion Trends">
+            <h2>Discover Fashion Trends</h2>
+            <img class="box-img" src="images/box8_image.jpg" alt="" />
+          </article>
+        </div>
+        <p class="empty-state" id="empty-state" hidden>No matching categories. Try another search or select All.</p>
+        <button class="reset-search" id="reset-search" type="button" hidden>Show all categories</button>
+      </section>
+    </main>
 
     <footer>
-      <div class="foot-pannel1">Back to Top</div>
-
+      <a class="foot-pannel1" href="#top">Back to Top</a>
       <div class="foot-pannel2">
-
-        <ul>
-          <li><p>Get to Know Us</p></li>
-          <li>Careers</li>
-          <li>Blog</li>
-          <li>About Amazon</li>
-          <li>Investor Relations</li>
-          <li>Amazon Devices</li>
-          <li>Amazon Science</li>          
-        </ul>
-
-
-
-
-        <ul>
-          <li><p>Get to Know Us</p></li>
-          <li>Careers</li>
-          <li>Blog</li>
-          <li>About Amazon</li>
-          <li>Investor Relations</li>
-          <li>Amazon Devices</li>
-          <li>Amazon Science</li>          
-        </ul>
-
-
-
-
-        <ul>
-          <li><p>Get to Know Us</p></li>
-          <li>Careers</li>
-          <li>Blog</li>
-          <li>About Amazon</li>
-          <li>Investor Relations</li>
-          <li>Amazon Devices</li>
-          <li>Amazon Science</li>          
-        </ul>
-
-
-
-
-        <ul>
-          <li><p>Get to Know Us</p></li>
-          <li>Careers</li>
-          <li>Blog</li>
-          <li>About Amazon</li>
-          <li>Investor Relations</li>
-          <li>Amazon Devices</li>
-          <li>Amazon Science</li>          
-        </ul>
+        <ul><li><strong>Get to Know Us</strong></li><li>Careers</li><li>Blog</li><li>About Amazon</li></ul>
+        <ul><li><strong>Company</strong></li><li>Investor Relations</li><li>Amazon Devices</li><li>Amazon Science</li></ul>
       </div>
-
-      <div class="foot-pannel3">
-        <div class="logo"></div>
-      </div>
-
+      <div class="foot-pannel3"><span class="logo" aria-label="Amazon"></span></div>
       <div class="foot-pannel4">
-        <div class="pages">
-          <a href="#">Condition of Use</a>
-          <a href="#">Privacy Notice</a>
-          <a href="#">Your Ads Privacy Choices</a> 
-        </div>
-        <div class="copyright">
-          © 1996-2023, Amazon.com, Inc. or its affiliates
-        </div>
+        <p class="copyright">© Amazon Clone academic project</p>
       </div>
     </footer>
   </body>
